@@ -13,16 +13,16 @@ I'm a cybersecurity student passionate about ethical hacking, penetration testin
 - Linux Security
 - Active Directory Security
 - Ethical Hacking
+- Digital Forensic
 
 ## 🛠️ Tools & Technologies
-- Kali Linux
-- Nmap
-- Burp Suite
-- Metasploit
-- Gobuster
-- Wireshark
-- Python
-- Linux
+- **Operating Systems:** Kali Linux, Linux, Windows
+- **Network Security:** Nmap, Wireshark, Netcat
+- **Web Application Security:** Burp Suite, OWASP ZAP
+- **Penetration Testing:** Metasploit Framework, Gobuster
+- **Security Frameworks:** OWASP Top 10, MITRE ATT&CK, PTES
+- **Scripting:** Python, Bash
+- **Active Directory Security:** BloodHound, Impacket
 
 ## 🚀 Projects
 | Project | Status |
