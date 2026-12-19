@@ -1,39 +1,45 @@
-# Hi, I’m Shahid👋  
-I’m a Cybersecurity student with a strong interest in understanding how digital systems work and how they can be protected from real-world threats.
-As a student, I focus on building a solid foundation in cybersecurity fundamentals — from networking and Linux systems to web application security. I believe the best way to learn security is through practice, so I regularly work on lab environments, CTF challenges, and small hands-on projects.
-I’m committed to continuously improving my technical skills and understanding both offensive and defensive security concepts.
+# Hi, I'm Shahid 👋
 
-## 🔐 What I’m Learning & Practicing
-- Web Application Security (OWASP Top 10)
-- SQL Injection & Cross-Site Scripting (XSS)
-- Authentication and session vulnerabilities
-- Networking fundamentals (TCP/IP, ports, protocols)
-- Linux system usage and command-line operations
-- Basic digital forensics concepts
+### Cybersecurity Student | Aspiring Penetration Tester
 
+Welcome to my GitHub profile!
 
-## 🛠 Tools & Technologies
-**Languages:**  
-Python, PHP (basic), Bash  
-**Security Tools:**  
-Nmap, Wireshark, Burp Suite (beginner level), Metasploit (basic)  
-**Environment:**  
-Kali Linux / Ubuntu, Git & GitHub  
+I'm a cybersecurity student passionate about ethical hacking, penetration testing, network security and learning how systems can be secured against cyber threats.
 
-## 📂 What You’ll Find on My GitHub
-This profile reflects my learning journey as a cybersecurity student.  
-Here, I share:
+## 🔐 Areas of Interest
+- Vulnerability Assessment & Penetration Testing (VAPT)
+- Web Application Security
+- Network Security
+- Linux Security
+- Active Directory Security
+- Ethical Hacking
 
-- Security notes and research  
-- CTF writeups  
-- Practice labs  
-- Beginner security tools built in Python  
-- Web vulnerability demonstrations (for educational purposes)
+## 🛠️ Tools & Technologies
+- Kali Linux
+- Nmap
+- Burp Suite
+- Metasploit
+- Gobuster
+- Wireshark
+- Python
+- Linux
 
-Each project represents practical learning and steady improvement.
+## 🚀 Projects
+| Project | Status |
+|---|---|
+| OWASP Juice Shop VAPT Report | In Progress |
+| Cybersecurity Write-ups | In Progress |
+| Security Headers Checker | In Progress |
 
-## 🎯 My Goal
+## 🎯 Current Goals
+- Improve practical penetration testing skills.
+- Learn web application security.
+- Practice Active Directory security assessments.
+- Build Python-based cybersecurity tools.
+- Document my cybersecurity learning journey.
 
-To build strong technical foundations in cybersecurity and grow into a professional who can secure systems, identify vulnerabilities, and contribute to safer digital environments.
+## 📫 Connect With Me
+- GitHub: [My GitHub Profile](https://github.com/YOUR-USERNAME)
 
-cybersecurity is a continuous learning process — and I’m dedicated to growing every day.
+---
+*Learning, Practicing and Building in Cybersecurity.*
