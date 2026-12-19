@@ -29,7 +29,6 @@ I'm a cybersecurity student passionate about ethical hacking, penetration testin
 |---|---|
 | OWASP Juice Shop VAPT Report | In Progress |
 | Cybersecurity Write-ups | In Progress |
-| Security Headers Checker | In Progress |
 
 ## 🎯 Current Goals
 - Improve practical penetration testing skills.
