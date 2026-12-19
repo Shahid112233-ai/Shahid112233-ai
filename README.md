@@ -39,7 +39,7 @@ I'm a cybersecurity student passionate about ethical hacking, penetration testin
 - Document my cybersecurity learning journey.
 
 ## 📫 Connect With Me
-- GitHub: [My GitHub Profile]((https://github.com/Shahid112233-ai))
+- GitHub: https://github.com/Shahid112233-ai
 
 ---
 *Learning, Practicing and Building in Cybersecurity.*
